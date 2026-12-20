@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Nisha and Ashish are getting married and would love you to join them. Reception 18 February 2027, wedding 19 February 2027, Mysuru.">
+<meta property="og:title" content="Join Nisha and Ashish">
+<meta property="og:description" content="We're getting married. Reception on 18 Feb and wedding on 19 Feb 2027 in Mysuru. It just wouldn't be the same without you!">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0c1747">
+<title>Join Nisha and Ashish</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap">
+<style>
+/* Layout concept: a dark navy arched hero and footer, around a beige body. The heartfelt note is the centre of the page. Pink blossoms and petals fall across the whole page. */
+:root {
+  color-scheme: light;
+  --navy: #0c1747;
+  --navy-2: #1a2a78;
+  --beige: #f4ead9;
+  --beige-deep: #eadcc3;
+  --cream: #fbf6ec;
+  --pink: #e0638b;
+  --pink-soft: #f7bdd0;
+  --rose-deep: #a82a58;
+  --ink: #0c1747;
+  --ink-soft: #4a5384;
+  --font-display: 'Bodoni Moda', 'Didot', 'Playfair Display', Georgia, serif;
+  --font-body: 'Jost', 'Avenir Next', 'Helvetica Neue', system-ui, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--beige); color: var(--ink);
+  font-family: var(--font-body); font-weight: 300; font-size: 1.06rem; line-height: 1.75;
+  overflow-x: clip; -webkit-font-smoothing: antialiased;
+}
+p { margin: 0; }
+.wrap {
+  position: relative; width: 100%; max-width: 760px; margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.eyebrow { font-weight: 500; font-size: .72rem; letter-spacing: .34em; text-transform: uppercase; color: var(--rose-deep); }
+
+
+/* Hero */
+.hero {
+  position: relative; overflow: hidden; text-align: center; color: var(--beige);
+  background: radial-gradient(90% 60% at 50% 0%, #243a9e 0%, transparent 72%), linear-gradient(180deg, var(--navy-2) 0%, var(--navy) 100%);
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px));
+  padding-top: calc(env(safe-area-inset-top, 0px) + clamp(4rem, 15vw, 5.5rem));
+  padding-bottom: clamp(4.5rem, 14vw, 6.5rem);
+  border-radius: 0 0 50% 50% / 0 0 38px 38px;
+}
+.hero .wrap { z-index: 1; }
+.mono { width: 104px; height: 104px; margin: 0 auto 1.4rem; display: block; }
+.mono circle { fill: none; stroke: var(--pink-soft); stroke-width: 1; }
+.mono text { font-family: var(--font-display); font-style: italic; font-size: 34px; fill: var(--beige); }
+.hero .eyebrow { color: var(--pink-soft); }
+h1 { margin: .9rem 0 1.1rem; font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: clamp(2.6rem, 12vw, 5.6rem); line-height: 1.05; text-wrap: balance; }
+h1 em { font-style: normal; font-weight: 400; color: var(--pink-soft); padding-inline: .1em; }
+.date { font-weight: 400; font-size: clamp(1rem, 4.4vw, 1.3rem); letter-spacing: .4em; font-variant-numeric: tabular-nums; }
+.place { margin-top: .25rem; color: var(--pink-soft); letter-spacing: .3em; text-transform: uppercase; font-size: .78rem; }
+
+/* Sections */
+.section { padding-block: clamp(3rem, 10vw, 5rem); text-align: center; }
+.band { background: var(--beige-deep); }
+.msg { position: relative; overflow: hidden; }
+.msg .section { padding-top: clamp(4.5rem, 16vw, 6.5rem); padding-bottom: clamp(4.5rem, 16vw, 6.5rem); z-index: 1; }
+.lead { margin: .8rem 0 0; font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: clamp(1.9rem, 8vw, 3rem); line-height: 1.15; color: var(--navy); text-wrap: balance; }
+.divider { display: block; width: min(220px, 60%); height: auto; margin: 1.3rem auto 1.5rem; }
+.copy { max-width: 28em; margin: 0 auto; font-size: 1.15rem; color: var(--ink); }
+.copy.close { margin-top: 1.3rem; font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: clamp(1.4rem, 5.8vw, 1.9rem); line-height: 1.35; color: var(--rose-deep); text-wrap: balance; }
+
+.events { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 1.1rem; margin-top: 1.8rem; }
+.event { min-width: 0; padding: 2.2rem 1.25rem 1.9rem; display: grid; gap: .15rem; justify-items: center; align-content: start; background: var(--cream); border: 1px solid rgba(12, 23, 71, .28); position: relative; }
+.event::before { content: ""; position: absolute; inset: 6px; border: 1px solid rgba(224, 99, 139, .45); pointer-events: none; }
+.event.dark { background: linear-gradient(180deg, var(--navy-2), var(--navy)); color: var(--beige); border-color: transparent; }
+.event.dark::before { border-color: rgba(247, 189, 208, .45); }
+.event .kind { font-weight: 500; font-size: .72rem; letter-spacing: .34em; text-transform: uppercase; color: var(--rose-deep); }
+.event.dark .kind { color: var(--pink-soft); }
+.event .day { font-size: .95rem; color: var(--ink-soft); letter-spacing: .08em; }
+.event.dark .day { color: var(--pink-soft); }
+.event .big { font-family: var(--font-display); font-size: 5rem; line-height: 1; font-weight: 400; color: var(--navy); font-variant-numeric: tabular-nums; margin-block: .2rem; }
+.event.dark .big { color: var(--beige); }
+.event .mon { font-size: 1.05rem; }
+.event .time { margin-top: .8rem; font-weight: 500; font-size: 1.1rem; }
+.event .note { color: var(--ink-soft); font-size: .92rem; min-height: 1.7em; }
+.event.dark .note { color: var(--pink-soft); }
+.btn { display: inline-block; margin-top: 1.1rem; padding: .7rem 1.3rem; border: 1px solid var(--navy); color: var(--navy); text-decoration: none; font-weight: 500; font-size: .7rem; letter-spacing: .24em; text-transform: uppercase; transition: background-color .25s ease, color .25s ease; }
+.btn:hover { background: var(--navy); color: var(--beige); }
+.btn:focus-visible { outline: 2px solid var(--rose-deep); outline-offset: 3px; }
+.event.dark .btn { border-color: var(--beige); color: var(--beige); }
+.event.dark .btn:hover { background: var(--beige); color: var(--navy); }
+.event.dark .btn:focus-visible { outline-color: var(--pink-soft); }
+
+.venue-name { margin-top: .8rem; font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: clamp(1.8rem, 7.4vw, 2.8rem); line-height: 1.15; color: var(--navy); text-wrap: balance; }
+.venue-addr { margin-top: .6rem; }
+
+.foot {
+  position: relative; overflow: hidden; text-align: center; color: var(--beige);
+  background: radial-gradient(90% 60% at 50% 100%, #243a9e 0%, transparent 72%), linear-gradient(0deg, var(--navy-2), var(--navy));
+  border-radius: 50% 50% 0 0 / 38px 38px 0 0;
+  padding-block: clamp(4rem, 12vw, 5.5rem) clamp(3.2rem, 10vw, 4.5rem);
+}
+.foot .wrap { z-index: 1; }
+.foot .with { font-family: var(--font-display); font-style: italic; font-size: 1.5rem; color: var(--pink-soft); }
+.foot .sign { font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: clamp(2.2rem, 9vw, 3.4rem); line-height: 1.1; margin-top: .3rem; }
+.foot .small { margin-top: 1.4rem; font-weight: 400; font-size: .8rem; letter-spacing: .4em; color: var(--pink-soft); font-variant-numeric: tabular-nums; }
+
+/* Falling pink blossoms and petals */
+#petals { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 5; }
+@media (prefers-reduced-motion: reduce) { #petals { display: none; } }
+</style>
+</head>
+<body>
+<canvas id="petals" aria-hidden="true"></canvas>
+
+<header class="hero">
+  <div class="wrap">
+    <svg class="mono" viewBox="0 0 124 124" aria-hidden="true"><circle cx="62" cy="62" r="60"/><text x="62" y="75" text-anchor="middle">N&amp;A</text></svg>
+    <p class="eyebrow">We're getting married</p>
+    <h1>Nisha <em>&amp;</em> Ashish</h1>
+    <p class="date">19 · 02 · 2027</p>
+    <p class="place">Mysuru</p>
+  </div>
+</header>
+
+<main>
+  <section class="msg">
+    <div class="wrap section">
+      <p class="copy">You've been a part of our lives and our story, through all the little moments, laughs and memories. So naturally, we can't imagine celebrating one of our biggest days without you!</p>
+      <p class="copy close">We wouldn't have it any other way than having you celebrate with us ❤️</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap section">
+      <div class="events">
+        <article class="event">
+          <p class="kind">Reception</p>
+          <p class="day">Thursday</p>
+          <p class="big">18</p>
+          <p class="mon">February 2027</p>
+          <p class="time">7:00 pm onwards</p>
+          <p class="note">&nbsp;</p>
+          <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Nisha+%26+Ashish+Reception&amp;dates=20270218T133000Z%2F20270218T163000Z&amp;details=Reception+for+the+wedding+of+Nisha+and+Ashish.&amp;location=Maangalya+Sangama+Convention+Hall%2C+J+Block%2C+Kanakadasa+Nagar%2C+Dattagalli%2C+Mysuru+570033" target="_blank" rel="noopener">Add to calendar</a>
+        </article>
+        <article class="event dark">
+          <p class="kind">Wedding ceremony</p>
+          <p class="day">Friday</p>
+          <p class="big">19</p>
+          <p class="mon">February 2027</p>
+          <p class="time">9:45 am to 10:30 am</p>
+          <p class="note">Muhurtham</p>
+          <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Nisha+%26+Ashish+Wedding&amp;dates=20270219T041500Z%2F20270219T050000Z&amp;details=Wedding+ceremony+of+Nisha+and+Ashish+%28Muhurtham%29.&amp;location=Maangalya+Sangama+Convention+Hall%2C+J+Block%2C+Kanakadasa+Nagar%2C+Dattagalli%2C+Mysuru+570033" target="_blank" rel="noopener">Add to calendar</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <p class="eyebrow">Where</p>
+    <p class="venue-name">Maangalya Sangama Convention Hall</p>
+    <p class="venue-addr">J Block, Kanakadasa Nagar, Dattagalli<br>Mysuru – 570 033</p>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Maangalya+Sangama+Convention+Hall+Dattagalli+Mysuru" target="_blank" rel="noopener">Open in Maps</a>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="with">With love</p>
+    <p class="sign">Nisha &amp; Ashish</p>
+    <p class="small">19 · 02 · 2027</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var cv = document.getElementById('petals');
+  var ctx = cv.getContext('2d');
+  var W = 0, H = 0, items = [];
+  var tones = [
+    ['#d65c88', '#f4a0bc', '#fff0f5'],
+    ['#e07096', '#f8b8cf', '#fff6f9'],
+    ['#c9507d', '#f08fb0', '#ffe6ee']
+  ];
+
+  function petalPath(c) {
+    c.beginPath();
+    c.moveTo(0, 0);
+    c.bezierCurveTo(-10, -8, -14, -28, -6, -38);
+    c.bezierCurveTo(-3, -41, -1, -40, 0, -37);
+    c.bezierCurveTo(1, -40, 3, -41, 6, -38);
+    c.bezierCurveTo(14, -28, 10, -8, 0, 0);
+    c.closePath();
+  }
+  function blossomSprite(t) {
+    var s = 96, c = document.createElement('canvas');
+    c.width = c.height = s;
+    var x = c.getContext('2d');
+    x.translate(s / 2, s / 2);
+    x.scale(1.05, 1.05);
+    for (var i = 0; i < 5; i++) {
+      x.save();
+      x.rotate(i * Math.PI * 2 / 5);
+      var g = x.createRadialGradient(0, 0, 2, 0, -22, 26);
+      g.addColorStop(0, t[0]); g.addColorStop(.5, t[1]); g.addColorStop(1, t[2]);
+      x.fillStyle = g;
+      petalPath(x);
+      x.fill();
+      x.lineWidth = .7; x.strokeStyle = 'rgba(150,30,80,.35)'; x.stroke();
+      x.restore();
+    }
+    x.fillStyle = '#e9b640';
+    x.beginPath(); x.arc(0, 0, 3, 0, 6.2832); x.fill();
+    x.strokeStyle = '#c98a1c'; x.lineWidth = .8; x.lineCap = 'round';
+    x.beginPath();
+    [[-6, -5], [6, -5], [7, 2], [-7, 2], [0, 7]].forEach(function (p) { x.moveTo(0, 0); x.lineTo(p[0], p[1]); });
+    x.stroke();
+    return c;
+  }
+  function petalSprite(t) {
+    var s = 64, c = document.createElement('canvas');
+    c.width = c.height = s;
+    var x = c.getContext('2d');
+    x.translate(s / 2, s * .78);
+    x.scale(1.2, 1.2);
+    var g = x.createRadialGradient(0, 0, 2, 0, -22, 30);
+    g.addColorStop(0, t[0]); g.addColorStop(.5, t[1]); g.addColorStop(1, t[2]);
+    x.fillStyle = g;
+    petalPath(x);
+    x.fill();
+    x.lineWidth = .7; x.strokeStyle = 'rgba(150,30,80,.35)'; x.stroke();
+    return c;
+  }
+  var blossoms = tones.map(blossomSprite);
+  var petalsS = tones.map(petalSprite);
+
+  function size() {
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth; H = window.innerHeight;
+    cv.width = W * dpr; cv.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  function make(initial) {
+    var isBlossom = Math.random() < .6;
+    var k = Math.floor(Math.random() * 3);
+    var small = W < 600;
+    return {
+      img: isBlossom ? blossoms[k] : petalsS[k],
+      s: isBlossom ? (small ? 8 : 10) + Math.random() * (small ? 7 : 9) : (small ? 6 : 8) + Math.random() * (small ? 6 : 8),
+      x: Math.random() * W,
+      y: initial ? Math.random() * H : -40,
+      vy: .4 + Math.random() * .75,
+      vx: (Math.random() - .5) * .3,
+      f: .5 + Math.random() * 1.1,
+      ph: Math.random() * 6.28,
+      r: Math.random() * 6.28,
+      vr: (Math.random() - .5) * .035,
+      fl: Math.random() * 6.28,
+      vf: .01 + Math.random() * .02,
+      flip: !isBlossom
+    };
+  }
+  size();
+  var count = W < 600 ? 80 : 130;
+  for (var i = 0; i < count; i++) items.push(make(true));
+  window.addEventListener('resize', size);
+
+  var t = 0;
+  function frame() {
+    t += .016;
+    ctx.clearRect(0, 0, W, H);
+    for (var j = 0; j < items.length; j++) {
+      var q = items[j];
+      q.y += q.vy;
+      q.x += q.vx + Math.sin(t * q.f + q.ph) * .6;
+      q.r += q.vr;
+      q.fl += q.vf;
+      if (q.y > H + 40) items[j] = q = make(false);
+      ctx.save();
+      ctx.translate(q.x, q.y);
+      ctx.rotate(q.r);
+      if (q.flip) ctx.scale(.45 + Math.abs(Math.cos(q.fl)) * .55, 1);
+      ctx.globalAlpha = .95;
+      ctx.drawImage(q.img, -q.s / 2, -q.s / 2, q.s, q.s);
+      ctx.restore();
+    }
+    requestAnimationFrame(frame);
+  }
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
